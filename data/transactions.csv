@@ -1,0 +1,421 @@
+id,remark,true_category
+76,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+138,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+218,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+80,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+271,Txn declined - incorrect MPIN entered by user on AmazonPay.,invalid_mpin
+324,Txn failed on WhatsApp Pay - poor network connectivity on customer device.,network_connectivity_issue
+167,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+179,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by ICICI.",daily_limit_exceeded
+420,"Txn failed at Axis - timeout while validating MPIN, please retry.",bank_server_timeout
+104,"No response from Yes Bank issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+367,"Possible double-debit detected, second attempt auto-cancelled by HDFC.",duplicate_transaction
+383,"Possible double-debit detected, second attempt auto-cancelled by PNB.",duplicate_transaction
+418,"Txn failed at PNB - timeout while validating MPIN, please retry.",bank_server_timeout
+341,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+3,Payment of Rs.999 via BHIM rejected due to low balance.,insufficient_funds
+116,"No response from Canara issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+146,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+4,Txn declined - available balance Rs.999 lower than requested amount at Axis.,insufficient_funds
+295,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+103,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+169,"Txn of Rs.499 exceeds remaining daily UPI limit, declined by IDBI.",daily_limit_exceeded
+86,"SBI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+350,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+134,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+409,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+411,Payment declined - NPCI switch flagged possible duplicate within same minute.,npci_switch_error
+57,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+10,"Debit failed: insufficient funds in remitter account, SBI core banking returned code 51.",insufficient_funds
+313,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+196,"Txn of Rs.9999 exceeds remaining daily UPI limit, declined by BOB.",daily_limit_exceeded
+34,Txn declined - available balance Rs.2300 lower than requested amount at IDBI.,insufficient_funds
+302,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+307,Transaction held by BOB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+401,"Beneficiary bank IDBI unreachable, retry failed due to network drop on device.",beneficiary_bank_unavailable
+17,Txn declined - available balance Rs.2300 lower than requested amount at ICICI.,insufficient_funds
+112,"SBI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+191,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by IDBI.",daily_limit_exceeded
+131,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+371,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+210,"Credit leg failed - SBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+217,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+346,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+357,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+139,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+6,Payment of Rs.15000 via BHIM rejected due to low balance.,insufficient_funds
+151,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+229,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+279,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+109,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+41,Transfer failed - beneficiary VPA not found or invalid on PhonePe.,wrong_vpa_or_account
+40,Txn declined - available balance Rs.2300 lower than requested amount at Axis.,insufficient_funds
+319,Transaction held by PNB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+194,Payment blocked - customer has crossed 24hr cumulative transfer limit on BHIM.,daily_limit_exceeded
+309,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+222,"Credit leg failed - IDBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+376,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+19,Txn declined - available balance Rs.9999 lower than requested amount at BOB.,insufficient_funds
+142,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+400,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+414,"Beneficiary bank BOB unreachable, retry failed due to network drop on device.",beneficiary_bank_unavailable
+117,"No response from Yes Bank issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+101,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+46,Transfer failed - beneficiary VPA not found or invalid on WhatsApp Pay.,wrong_vpa_or_account
+33,Txn declined - available balance Rs.999 lower than requested amount at Kotak.,insufficient_funds
+163,Payment blocked - customer has crossed 24hr cumulative transfer limit on WhatsApp Pay.,daily_limit_exceeded
+115,"No response from Yes Bank issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+268,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+399,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+340,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+35,Payment of Rs.24999 via AmazonPay rejected due to low balance.,insufficient_funds
+406,"Beneficiary bank HDFC unreachable, retry failed due to network drop on device.",beneficiary_bank_unavailable
+419,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+178,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by PNB.",daily_limit_exceeded
+120,"No response from ICICI issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+172,Payment blocked - customer has crossed 24hr cumulative transfer limit on WhatsApp Pay.,daily_limit_exceeded
+326,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+227,Beneficiary bank Yes Bank is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+365,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+184,Payment blocked - customer has crossed 24hr cumulative transfer limit on PhonePe.,daily_limit_exceeded
+225,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+78,Txn rejected: entered account number / IFSC combination does not exist at Yes Bank.,wrong_vpa_or_account
+345,"Request could not reach Yes Bank gateway due to network drop, please retry.",network_connectivity_issue
+363,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+2,Txn declined - available balance Rs.2300 lower than requested amount at ICICI.,insufficient_funds
+269,Txn declined - incorrect MPIN entered by user on Paytm.,invalid_mpin
+152,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+272,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+232,"Credit leg failed - Yes Bank unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+51,Txn rejected: entered account number / IFSC combination does not exist at Axis.,wrong_vpa_or_account
+94,"IDBI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+96,"No response from Kotak issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+392,"Possible double-debit detected, second attempt auto-cancelled by PNB.",duplicate_transaction
+23,"Debit failed: insufficient funds in remitter account, Axis core banking returned code 51.",insufficient_funds
+358,Txn failed on WhatsApp Pay - poor network connectivity on customer device.,network_connectivity_issue
+93,"No response from BOB issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+249,"Authentication failed, wrong UPI PIN, attempt 1 of 3.",invalid_mpin
+305,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+30,"Debit failed: insufficient funds in remitter account, Yes Bank core banking returned code 51.",insufficient_funds
+417,Payment declined - NPCI switch flagged possible duplicate within same minute.,npci_switch_error
+110,"No response from Canara issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+325,"Request could not reach IDBI gateway due to network drop, please retry.",network_connectivity_issue
+119,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+8,"Debit failed: insufficient funds in remitter account, ICICI core banking returned code 51.",insufficient_funds
+83,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+245,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+398,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+37,Payment of Rs.15000 via AmazonPay rejected due to low balance.,insufficient_funds
+356,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+416,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+242,Txn declined - incorrect MPIN entered by user on GPay.,invalid_mpin
+132,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+267,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+219,"Credit leg failed - HDFC unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+125,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+166,"Txn of Rs.9999 exceeds remaining daily UPI limit, declined by ICICI.",daily_limit_exceeded
+380,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+1,Payment of Rs.999 via WhatsApp Pay rejected due to low balance.,insufficient_funds
+18,"Debit failed: insufficient funds in remitter account, Kotak core banking returned code 51.",insufficient_funds
+99,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+176,Payment blocked - customer has crossed 24hr cumulative transfer limit on BHIM.,daily_limit_exceeded
+160,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+285,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+92,"IDBI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+43,Txn rejected: entered account number / IFSC combination does not exist at Yes Bank.,wrong_vpa_or_account
+290,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+130,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+236,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+60,Txn rejected: entered account number / IFSC combination does not exist at SBI.,wrong_vpa_or_account
+276,"Authentication failed, wrong UPI PIN, attempt 2 of 3.",invalid_mpin
+13,Txn declined - available balance Rs.499 lower than requested amount at Axis.,insufficient_funds
+368,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+62,Transfer failed - beneficiary VPA not found or invalid on AmazonPay.,wrong_vpa_or_account
+28,"Debit failed: insufficient funds in remitter account, HDFC core banking returned code 51.",insufficient_funds
+193,Payment blocked - customer has crossed 24hr cumulative transfer limit on PhonePe.,daily_limit_exceeded
+410,Payment declined - NPCI switch flagged possible duplicate within same minute.,npci_switch_error
+70,Transfer failed - beneficiary VPA not found or invalid on WhatsApp Pay.,wrong_vpa_or_account
+52,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+372,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+327,Txn failed on WhatsApp Pay - poor network connectivity on customer device.,network_connectivity_issue
+390,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+114,"No response from Canara issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+228,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+273,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+413,"Txn failed at PNB - timeout while validating MPIN, please retry.",bank_server_timeout
+11,Payment of Rs.999 via GPay rejected due to low balance.,insufficient_funds
+75,Txn rejected: entered account number / IFSC combination does not exist at PNB.,wrong_vpa_or_account
+389,"Possible double-debit detected, second attempt auto-cancelled by Kotak.",duplicate_transaction
+89,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+277,Txn declined - incorrect MPIN entered by user on AmazonPay.,invalid_mpin
+339,Txn failed on Paytm - poor network connectivity on customer device.,network_connectivity_issue
+212,"Credit leg failed - Kotak unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+387,"Possible double-debit detected, second attempt auto-cancelled by HDFC.",duplicate_transaction
+32,Payment of Rs.499 via Paytm rejected due to low balance.,insufficient_funds
+220,"Credit leg failed - HDFC unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+270,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+381,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+90,"No response from Yes Bank issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+183,"Txn of Rs.4999 exceeds remaining daily UPI limit, declined by IDBI.",daily_limit_exceeded
+332,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+378,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+281,Transaction held by Yes Bank risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+278,Txn declined - incorrect MPIN entered by user on AmazonPay.,invalid_mpin
+247,"Authentication failed, wrong UPI PIN, attempt 1 of 3.",invalid_mpin
+58,Transfer failed - beneficiary VPA not found or invalid on WhatsApp Pay.,wrong_vpa_or_account
+253,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+143,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+263,Txn declined - incorrect MPIN entered by user on WhatsApp Pay.,invalid_mpin
+64,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+283,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+405,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+195,Payment blocked - customer has crossed 24hr cumulative transfer limit on WhatsApp Pay.,daily_limit_exceeded
+374,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+165,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+91,"ICICI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+140,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+407,"Beneficiary bank Canara unreachable, retry failed due to network drop on device.",beneficiary_bank_unavailable
+348,"Request could not reach Axis gateway due to network drop, please retry.",network_connectivity_issue
+118,"Canara core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+45,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+203,"Credit leg failed - SBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+97,"No response from IDBI issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+312,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+223,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+170,Payment blocked - customer has crossed 24hr cumulative transfer limit on PhonePe.,daily_limit_exceeded
+260,"Authentication failed, wrong UPI PIN, attempt 1 of 3.",invalid_mpin
+286,Transaction held by BOB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+54,Txn rejected: entered account number / IFSC combination does not exist at Axis.,wrong_vpa_or_account
+133,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+36,Txn declined - available balance Rs.24999 lower than requested amount at Yes Bank.,insufficient_funds
+388,"Possible double-debit detected, second attempt auto-cancelled by BOB.",duplicate_transaction
+386,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+187,Payment blocked - customer has crossed 24hr cumulative transfer limit on BHIM.,daily_limit_exceeded
+189,Payment blocked - customer has crossed 24hr cumulative transfer limit on AmazonPay.,daily_limit_exceeded
+121,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+157,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+129,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+200,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by Yes Bank.",daily_limit_exceeded
+53,Transfer failed - beneficiary VPA not found or invalid on PhonePe.,wrong_vpa_or_account
+366,"Possible double-debit detected, second attempt auto-cancelled by ICICI.",duplicate_transaction
+106,"No response from HDFC issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+39,Payment of Rs.9999 via AmazonPay rejected due to low balance.,insufficient_funds
+391,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+370,"Possible double-debit detected, second attempt auto-cancelled by SBI.",duplicate_transaction
+113,"ICICI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+250,"Authentication failed, wrong UPI PIN, attempt 2 of 3.",invalid_mpin
+49,Txn rejected: entered account number / IFSC combination does not exist at Axis.,wrong_vpa_or_account
+246,Txn declined - incorrect MPIN entered by user on Paytm.,invalid_mpin
+180,"Txn of Rs.499 exceeds remaining daily UPI limit, declined by BOB.",daily_limit_exceeded
+403,Payment declined - NPCI switch flagged possible duplicate within same minute.,npci_switch_error
+9,Txn declined - available balance Rs.999 lower than requested amount at BOB.,insufficient_funds
+349,Txn failed on AmazonPay - poor network connectivity on customer device.,network_connectivity_issue
+364,"Possible double-debit detected, second attempt auto-cancelled by SBI.",duplicate_transaction
+211,"Credit leg failed - ICICI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+291,Transaction held by Canara risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+333,Txn failed on BHIM - poor network connectivity on customer device.,network_connectivity_issue
+216,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+230,"Credit leg failed - Axis unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+159,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+404,"Beneficiary bank Yes Bank unreachable, retry failed due to network drop on device.",beneficiary_bank_unavailable
+237,"Credit leg failed - BOB unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+135,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+44,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+123,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+244,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+14,Txn declined - available balance Rs.999 lower than requested amount at BOB.,insufficient_funds
+185,"Txn of Rs.4999 exceeds remaining daily UPI limit, declined by ICICI.",daily_limit_exceeded
+59,Transfer failed - beneficiary VPA not found or invalid on GPay.,wrong_vpa_or_account
+297,Transaction held by HDFC risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+342,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+199,Payment blocked - customer has crossed 24hr cumulative transfer limit on BHIM.,daily_limit_exceeded
+201,"Credit leg failed - SBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+262,"Authentication failed, wrong UPI PIN, attempt 1 of 3.",invalid_mpin
+68,Transfer failed - beneficiary VPA not found or invalid on Paytm.,wrong_vpa_or_account
+252,"Authentication failed, wrong UPI PIN, attempt 2 of 3.",invalid_mpin
+375,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+7,"Debit failed: insufficient funds in remitter account, ICICI core banking returned code 51.",insufficient_funds
+162,Payment blocked - customer has crossed 24hr cumulative transfer limit on WhatsApp Pay.,daily_limit_exceeded
+359,"Request could not reach Yes Bank gateway due to network drop, please retry.",network_connectivity_issue
+224,"Credit leg failed - HDFC unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+294,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+335,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+204,Beneficiary bank PNB is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+408,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+150,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+107,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+29,Txn declined - available balance Rs.24999 lower than requested amount at SBI.,insufficient_funds
+415,Payment declined - NPCI switch flagged possible duplicate within same minute.,npci_switch_error
+85,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+95,"SBI core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+308,Transaction held by PNB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+209,Beneficiary bank HDFC is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+122,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+265,Txn declined - incorrect MPIN entered by user on AmazonPay.,invalid_mpin
+314,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+182,Payment blocked - customer has crossed 24hr cumulative transfer limit on GPay.,daily_limit_exceeded
+251,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+402,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+154,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+287,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+84,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+352,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+336,Txn failed on BHIM - poor network connectivity on customer device.,network_connectivity_issue
+72,Transfer failed - beneficiary VPA not found or invalid on GPay.,wrong_vpa_or_account
+330,"Request could not reach HDFC gateway due to network drop, please retry.",network_connectivity_issue
+77,Txn rejected: entered account number / IFSC combination does not exist at PNB.,wrong_vpa_or_account
+234,"Credit leg failed - Canara unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+266,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+243,"Authentication failed, wrong UPI PIN, attempt 2 of 3.",invalid_mpin
+171,Payment blocked - customer has crossed 24hr cumulative transfer limit on GPay.,daily_limit_exceeded
+71,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+20,Txn declined - available balance Rs.9999 lower than requested amount at Axis.,insufficient_funds
+300,Transaction held by PNB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+21,"Debit failed: insufficient funds in remitter account, ICICI core banking returned code 51.",insufficient_funds
+257,"Authentication failed, wrong UPI PIN, attempt 3 of 3.",invalid_mpin
+318,Transaction held by IDBI risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+261,"Authentication failed, wrong UPI PIN, attempt 3 of 3.",invalid_mpin
+102,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+362,"Possible double-debit detected, second attempt auto-cancelled by BOB.",duplicate_transaction
+301,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+174,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by HDFC.",daily_limit_exceeded
+192,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+323,Txn failed on PhonePe - poor network connectivity on customer device.,network_connectivity_issue
+344,Txn failed on BHIM - poor network connectivity on customer device.,network_connectivity_issue
+66,Transfer failed - beneficiary VPA not found or invalid on Paytm.,wrong_vpa_or_account
+61,Transfer failed - beneficiary VPA not found or invalid on GPay.,wrong_vpa_or_account
+144,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+282,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+347,"Request could not reach ICICI gateway due to network drop, please retry.",network_connectivity_issue
+384,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+198,"Txn of Rs.9999 exceeds remaining daily UPI limit, declined by PNB.",daily_limit_exceeded
+373,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+148,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+284,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+186,"Txn of Rs.4999 exceeds remaining daily UPI limit, declined by IDBI.",daily_limit_exceeded
+100,"No response from Axis issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+354,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+292,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+27,"Debit failed: insufficient funds in remitter account, HDFC core banking returned code 51.",insufficient_funds
+206,"Credit leg failed - ICICI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+397,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+303,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+207,"Credit leg failed - BOB unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+188,Payment blocked - customer has crossed 24hr cumulative transfer limit on AmazonPay.,daily_limit_exceeded
+393,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+69,Txn rejected: entered account number / IFSC combination does not exist at Axis.,wrong_vpa_or_account
+221,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+56,Txn rejected: entered account number / IFSC combination does not exist at BOB.,wrong_vpa_or_account
+5,Payment of Rs.499 via PhonePe rejected due to low balance.,insufficient_funds
+275,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+147,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+241,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+306,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+254,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+145,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+343,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+25,Payment of Rs.1500 via AmazonPay rejected due to low balance.,insufficient_funds
+181,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+299,Transaction held by BOB risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+111,"HDFC core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+377,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+235,"Credit leg failed - HDFC unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+259,"Authentication failed, wrong UPI PIN, attempt 3 of 3.",invalid_mpin
+202,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+47,Txn rejected: entered account number / IFSC combination does not exist at BOB.,wrong_vpa_or_account
+12,"Debit failed: insufficient funds in remitter account, IDBI core banking returned code 51.",insufficient_funds
+385,"Possible double-debit detected, second attempt auto-cancelled by PNB.",duplicate_transaction
+158,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+331,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+240,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+355,"Request could not reach Axis gateway due to network drop, please retry.",network_connectivity_issue
+256,Txn declined - incorrect MPIN entered by user on PhonePe.,invalid_mpin
+337,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+98,"Yes Bank core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+361,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+394,"Possible double-debit detected, second attempt auto-cancelled by SBI.",duplicate_transaction
+168,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+82,"No response from HDFC issuer within 30s, transaction marked TIMED OUT.",bank_server_timeout
+128,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+215,"Credit leg failed - BOB unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+316,Transaction held by ICICI risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+197,Payment blocked - customer has crossed 24hr cumulative transfer limit on GPay.,daily_limit_exceeded
+382,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+26,"Debit failed: insufficient funds in remitter account, IDBI core banking returned code 51.",insufficient_funds
+50,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+73,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+127,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+231,"Credit leg failed - PNB unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+137,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+63,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+239,"Credit leg failed - IDBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+124,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+360,Txn failed on BHIM - poor network connectivity on customer device.,network_connectivity_issue
+55,Transfer failed - beneficiary VPA not found or invalid on BHIM.,wrong_vpa_or_account
+288,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+264,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+190,Payment blocked - customer has crossed 24hr cumulative transfer limit on Paytm.,daily_limit_exceeded
+67,Transfer failed - beneficiary VPA not found or invalid on AmazonPay.,wrong_vpa_or_account
+205,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+177,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+164,"Txn of Rs.2300 exceeds remaining daily UPI limit, declined by Canara.",daily_limit_exceeded
+161,Payment blocked - customer has crossed 24hr cumulative transfer limit on Paytm.,daily_limit_exceeded
+74,Transfer failed - beneficiary VPA not found or invalid on WhatsApp Pay.,wrong_vpa_or_account
+311,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+175,Per-transaction cap exceeded for new beneficiary added in last 24 hours.,daily_limit_exceeded
+105,"PNB core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+238,"Payee bank system down for maintenance, txn routed back as failure.",beneficiary_bank_unavailable
+379,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+213,"Credit leg failed - Kotak unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+226,Beneficiary bank Kotak is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+81,"Remitter bank server timeout during debit confirmation, auto-reversal initiated.",bank_server_timeout
+31,"Debit failed: insufficient funds in remitter account, ICICI core banking returned code 51.",insufficient_funds
+353,"Request could not reach Canara gateway due to network drop, please retry.",network_connectivity_issue
+38,Payment of Rs.2300 via BHIM rejected due to low balance.,insufficient_funds
+233,"Credit leg failed - IDBI unavailable, amount will be auto-reversed to remitter.",beneficiary_bank_unavailable
+153,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+208,Beneficiary bank Yes Bank is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+351,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+126,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+248,Txn declined - incorrect MPIN entered by user on Paytm.,invalid_mpin
+155,"Txn failed at NPCI mapper, response code RB1 (ambiguous transaction).",npci_switch_error
+396,Txn rejected - duplicate request with same reference ID already processed.,duplicate_transaction
+149,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+280,"Authentication failed, wrong UPI PIN, attempt 2 of 3.",invalid_mpin
+322,"Request could not reach ICICI gateway due to network drop, please retry.",network_connectivity_issue
+255,Txn declined - incorrect MPIN entered by user on BHIM.,invalid_mpin
+16,Txn declined - available balance Rs.4999 lower than requested amount at HDFC.,insufficient_funds
+328,"Request could not reach Kotak gateway due to network drop, please retry.",network_connectivity_issue
+317,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+214,Beneficiary bank Axis is currently not responding to credit confirmation request.,beneficiary_bank_unavailable
+293,Transaction held by Yes Bank risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+108,"Canara core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+334,Txn failed on GPay - poor network connectivity on customer device.,network_connectivity_issue
+136,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
+296,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+395,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+412,Debit held by risk engine due to unusually high amount near daily limit.,fraud_suspected_blocked
+24,"Debit failed: insufficient funds in remitter account, SBI core banking returned code 51.",insufficient_funds
+42,Transfer failed - beneficiary VPA not found or invalid on GPay.,wrong_vpa_or_account
+15,Payment of Rs.9999 via Paytm rejected due to low balance.,insufficient_funds
+22,Txn declined - available balance Rs.4999 lower than requested amount at IDBI.,insufficient_funds
+289,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+173,"Txn of Rs.1500 exceeds remaining daily UPI limit, declined by ICICI.",daily_limit_exceeded
+310,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+369,Idempotency check failed: identical txn ID submitted twice within 1 minute.,duplicate_transaction
+320,Transaction held by ICICI risk engine - suspected fraud pattern detected.,fraud_suspected_blocked
+338,"Request could not reach Kotak gateway due to network drop, please retry.",network_connectivity_issue
+88,"Axis core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+79,Transfer failed - beneficiary VPA not found or invalid on GPay.,wrong_vpa_or_account
+298,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+304,"Payment blocked by anti-fraud rules, account flagged for review.",fraud_suspected_blocked
+87,"Kotak core banking server did not respond within timeout window, txn reversed.",bank_server_timeout
+329,"Request could not reach Canara gateway due to network drop, please retry.",network_connectivity_issue
+258,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+48,Transfer failed - beneficiary VPA not found or invalid on BHIM.,wrong_vpa_or_account
+274,"MPIN validation failed at remitter bank, txn not authorized.",invalid_mpin
+315,"Txn auto-declined: velocity check triggered, possible mule account activity.",fraud_suspected_blocked
+156,NPCI switch returned error code U30 - unable to route transaction.,npci_switch_error
+321,"Mobile data interrupted mid-transaction, status unknown, auto-reversed.",network_connectivity_issue
+65,Payment bounced back - incorrect UPI ID entered by remitter.,wrong_vpa_or_account
+141,"Switch declined with generic decline code 96, retry recommended.",npci_switch_error
